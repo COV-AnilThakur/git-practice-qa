@@ -1,0 +1,6 @@
+This is for testing only.
+
+git clone repo
+git checkout master
+git branch
+git reset --soft HEAD~1
