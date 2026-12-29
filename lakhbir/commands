@@ -6,3 +6,4 @@ git reset --hard HEAD^
 git reset --mix HEAD^
 
 git push 
+ git push --set-upstream origin feature/lakhbir/function1
