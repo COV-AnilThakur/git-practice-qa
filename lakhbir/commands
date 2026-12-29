@@ -4,3 +4,5 @@ git commit -m "lakhbir/functionone"
 git reset --soft HEAD^
 git reset --hard HEAD^
 git reset --mix HEAD^
+
+git push 
