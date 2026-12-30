@@ -7,3 +7,6 @@ git reset --mix HEAD^
 
 git push 
  git push --set-upstream origin feature/lakhbir/function1
+
+ git push --force-with-lease origin feature/lakhbir/function1
+ git  fetch
