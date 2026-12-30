@@ -1,0 +1,6 @@
+git checkout -b "feature/12345"
+Git add .
+git commit -m "story/12345login functionality"
+git reset --soft HEAD~1
+git  reset --mix HEAD~1
+git reset --hard HEAD~1
